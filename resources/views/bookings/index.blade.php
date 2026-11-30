@@ -42,7 +42,7 @@
 
                     <div>
                         <strong>Número de serie:</strong>
-                        {{ $booking->bike?->serial_number ?? 'No disponible' }}
+                        {{ $booking->bike?->model ?? 'No disponible' }}
                     </div>
 
                     <div>
